@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Local agent skills
+.agents/
+
+# Rust
+engine/target/
+
+# Swift / Xcode / App bundles
+macos/.build/
+macos/.swiftpm/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+dist/
+
+# Generated scan outputs & diagnostics
+*.tif
+*.tiff
+*.png
+!macos/Sources/**/Resources/*.png
+*.jpg
+*.jpeg
+*.filmscan.json

@@ -1,0 +1,7 @@
+[package]
+name = "film-engine"
+version = "0.1.0"
+edition = "2021"
+description = "Platform-independent 16-bit linear film scanning and negative inversion engine"
+
+[dependencies]

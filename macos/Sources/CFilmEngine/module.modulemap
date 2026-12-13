@@ -1,0 +1,4 @@
+module CFilmEngine {
+    header "include/film_engine.h"
+    export *
+}
